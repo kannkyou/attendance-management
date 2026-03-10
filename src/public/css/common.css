@@ -1,0 +1,64 @@
+.header {
+  background: #000;
+  color: #fff;
+}
+
+.header__inner {
+  height: 60px;
+  width: 100%;
+  padding: 0 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.header__logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.header__logo img {
+  height: 28px;
+  width: auto;
+  display: block;
+}
+
+.header-nav {
+  margin-left: auto; /* ロゴの右に押し出す */
+}
+
+.header-nav__list {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.header-nav__item {
+  display: flex;
+  align-items: center;
+}
+
+.header-nav__link {
+  color: #fff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  transition: opacity 0.2s ease;
+}
+
+.header-nav__link:hover {
+  opacity: 0.7;
+}
+
+.header-nav__button {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font: inherit;
+}

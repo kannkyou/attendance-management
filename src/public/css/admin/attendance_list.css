@@ -1,0 +1,103 @@
+body {
+    background: #f1f1f5;
+}
+
+.admin-attendance-list-page {
+    padding: 40px 20px 80px;
+}
+
+.admin-attendance-list-page__inner {
+    max-width: 880px;
+    margin: 0 auto;
+}
+
+.admin-attendance-list-page__title {
+    margin: 0 0 28px;
+    padding-left: 16px;
+    border-left: 6px solid #000;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.admin-attendance-list-page__date-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    padding: 14px 20px;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.admin-attendance-list-page__date-link {
+    color: #666666;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.admin-attendance-list-page__date-current {
+    font-size: 18px;
+    font-weight: 700;
+    color: #000000;
+}
+
+.admin-attendance-list-page__table-wrap {
+    overflow-x: auto;
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.admin-attendance-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.admin-attendance-list-table th,
+.admin-attendance-list-table td {
+    padding: 14px 12px;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.admin-attendance-list-table th {
+    background: #ffffff;
+    color: #666666;
+    font-weight: 700;
+}
+
+.admin-attendance-list-table td a {
+    color: #000000;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.admin-attendance-list-page__date-form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.admin-attendance-list-page__date-picker-button {
+    border: none;
+    background: transparent;
+    padding: 0;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-attendance-list-page__date-hidden-form {
+    margin: 0;
+}
+
+.admin-attendance-list-page__date-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+    width: 0;
+    height: 0;
+}

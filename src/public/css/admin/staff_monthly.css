@@ -1,0 +1,189 @@
+.attendance-list {
+    min-height: 100vh;
+    padding: 40px 16px;
+    background: #f3f3f3;
+}
+
+.attendance-list__container {
+    max-width: 760px;
+    margin: 0 auto;
+}
+
+.attendance-list__header {
+    margin-bottom: 16px;
+}
+
+.attendance-list__title {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.attendance-list__title-mark {
+    width: 6px;
+    height: 18px;
+    background: #111;
+    border-radius: 2px;
+}
+
+.attendance-list__monthbar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 8px;
+
+    padding: 12px 16px;
+    background: #fff;
+    border: 1px solid #e6e6e6;
+    border-radius: 10px;
+}
+
+.attendance-list__monthbtn:first-child {
+    justify-self: start;
+}
+
+.attendance-list__monthbtn:last-child {
+    justify-self: end;
+}
+
+.attendance-list__monthbtn {
+    font-size: 12px;
+    color: #111;
+    text-decoration: none;
+    padding: 8px 10px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.attendance-list__monthbtn:hover {
+    background: #f3f3f3;
+}
+
+.attendance-list__monthcenter {
+    justify-self: center;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.attendance-list__calendar-icon {
+    font-size: 14px;
+    line-height: 1;
+}
+
+.attendance-list__monthlabel {
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    user-select: none;
+}
+
+.attendance-list__monthpicker {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.attendance-list__table-wrap {
+    background: #e6e6e6; 
+    border: 1px solid #e6e6e6;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.attendance-list__table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;  
+}
+
+.attendance-list__table thead th {
+    background: #fff;
+    font-size: 12px;
+    font-weight: 400;
+    text-align: center;
+    padding: 10px 8px;
+    border-bottom: 1px solid #eaeaea;
+}
+
+.attendance-list__table tbody td {
+    background: #fff;
+    font-size: 12px;
+    padding: 10px 8px;
+    text-align: center;
+    border-bottom: 1px solid #f0f0f0;
+    color: #111;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.attendance-list__table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.col-date {
+    width: 22%;
+    text-align: left;
+    padding-left: 14px;
+}
+
+.col-time {
+    width: 14%;
+}
+
+.col-action {
+    width: 10%;
+}
+
+.attendance-list__detail-link {
+    color: #111;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.attendance-list__detail-link:hover {
+    text-decoration: underline;
+}
+
+.is-empty td {
+    color: #9a9a9a;
+}
+
+.is-empty .col-total {
+    color: #111;
+}
+
+.attendance-list__actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 24px;
+}
+
+.attendance-list__csv-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    height: 44px;
+    padding: 0 20px;
+    border: none;
+    border-radius: 6px;
+    background: #111;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}

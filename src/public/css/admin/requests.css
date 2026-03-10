@@ -1,0 +1,77 @@
+body {
+    background: #f1f1f5;
+}
+
+.request-list-page {
+    padding: 40px 20px 80px;
+}
+
+.request-list-page__inner {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.request-list-page__title {
+    margin: 0 0 32px;
+    padding-left: 16px;
+    border-left: 6px solid #000;
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.request-list-page__tabs {
+    display: flex;
+    gap: 48px;
+    padding:0px 30px 12px 30px;
+    border-bottom: 1px solid #000;
+    margin-bottom: 32px;
+}
+
+.request-list-page__tab {
+    color: #000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.request-list-page__tab.is-active {
+    font-weight: 700;
+}
+
+.request-list-table-wrap {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 8px;
+}
+
+.request-list-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.request-list-table th,
+.request-list-table td {
+    padding: 16px 12px;
+    border-bottom: 1px solid #e5e5e5;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.request-list-table th {
+    font-weight: 700;
+    color: #666;
+}
+
+.request-list-table td a {
+    color: #000;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.request-list-page__pagination {
+    margin-top: 24px;
+    display: flex;
+    justify-content: center;
+}

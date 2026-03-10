@@ -1,0 +1,71 @@
+.attendance {
+  min-height: calc(100vh - 60px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f2f2f2;
+}
+
+.attendance__container {
+  text-align: center;
+  display: grid;
+  gap: 18px;
+  justify-items: center;
+}
+
+.attendance__status {
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: #d9d9d9;
+  color: #333;
+}
+
+.attendance__date {
+  font-size: 20px;
+  font-weight: 600;
+  color: #111;
+}
+
+.attendance__time {
+  font-size: 56px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #000;
+}
+
+.attendance__button {
+  margin-top: 8px;
+  width: 140px;
+  height: 48px;
+  border: none;
+  border-radius: 8px;
+  background: #000;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.attendance__button:hover {
+  opacity: 0.85;
+}
+
+.attendance__button-row {
+  display: flex;
+  gap: 22px;
+  margin-top: 8px;
+}
+
+.attendance__button--ghost {
+  background: #fff;
+  color: #000;
+}
+
+.attendance__done {
+  margin-top: 8px;
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.3em;
+  color: #333;
+}
